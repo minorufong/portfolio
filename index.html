@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hin Kei — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo">Hin Kei</div>
+  <nav>
+    <a href="#">Work</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Creative Designer crafting thoughtful visual systems</h1>
+</section>
+
+<section class="filters">
+  <button onclick="filterProjects('all')" class="active">All</button>
+  <button onclick="filterProjects('branding')">Branding</button>
+  <button onclick="filterProjects('digital')">Digital</button>
+  <button onclick="filterProjects('events')">Events</button>
+</section>
+
+<section id="projects" class="grid"></section>
+
+<footer class="footer">
+  <p>© 2026 Hin Kei</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
